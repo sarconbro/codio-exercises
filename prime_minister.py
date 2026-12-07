@@ -14,6 +14,9 @@ def is_divisible_by(number, by):
 
 def is_prime(number):
     """Return True if number is only divisible by 1 and itself."""
+    # 0 and 1 are not prime numbers.
+    if number < 2:
+        return False
     # Check every number between 2 and number - 1. No special case is
     # needed for 2: the range is empty, so the loop is skipped and the
     # function returns True.
