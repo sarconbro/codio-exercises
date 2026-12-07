@@ -2,11 +2,12 @@
 
 
 def main():
-  total = 0
-  while total < 1000:
-    num = int(input('Enter your number: '))
-    total += num
-  print('Final sum:', total)
+    total = 0
+    while total < 1000:
+        num = int(input('Enter your number: '))
+        total += num
+    print('Final sum:', total)
+
 
 if __name__ == "__main__":
     main()
