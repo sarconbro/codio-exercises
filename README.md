@@ -1,6 +1,6 @@
 # Codio Exercises
 
-Graded Codio exercises from the Masterschool Python bootcamp.
+Graded Codio exercises from my training at MSIT (Master School Institute of Technology).
 
 | File | Week | Description |
 |---|---|---|
